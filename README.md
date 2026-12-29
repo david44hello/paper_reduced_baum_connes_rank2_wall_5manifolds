@@ -1,0 +1,24 @@
+# The Reduced Baum–Connes Conjecture Holds for Closed Real-Analytic Nonpositively Curved 5-Manifolds with Flat-Intersecting Rank-2 Walls, Including Abresch–Schroeder Blow-Ups
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-29)  
+**Permanent record:** https://mathpreprints.org/CBWPV.WKHPB  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25762883  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25762882
+
+## Abstract
+
+We establish membership in the operator diameter-halving class C_ODH, zero exponential convolution decay rate lim_(R -> ∞) R^(-1) log C_w(R) = 0, and the reduced Baum–Connes conjecture with trivial complex coefficients for new classes of irreducible rank-1 closed real-analytic nonpositively curved 5-manifolds with intersecting codimension-1 walls, addressing the rank-2 wall regime of the higher-dimensional real-analytic manifold problem posed in Goel (2026). First, we prove that every closed irreducible rank-1 real-analytic nonpositively curved 5-manifold satisfying the rank-2 wall hypotheses (H1)–(H2)—whose maximal higher-rank submanifolds consist of finitely many Γ-orbits of closed rank-2 walls W ≅ Q³ × ℝ_W (with irreducible nonflat 3-dimensional bases Q³ and pairwise 3-flat intersections) and isolated flats disjoint from walls with isolated Tits components—automatically satisfies pairwise wall orthogonality, absence of triple wall intersections (ruling out both transverse and co-axial triple intersections), and the isolated flats property in every base Q³; combining these geometric constraints with radial-band localization and three-dimensional CAT(0) Assouad–Nagata compression yields M̃⁵ ∈ C_ODH. Second, we show that every closed real-analytic 5-manifold equipped with the metric constructed by Abresch and Schroeder (1996) satisfies these hypotheses—resolving the non-orientability of blown-up 3-dimensional strata via a finite cover diffeomorphic to the orientable double D(M₀⁺)—and exhibit explicit infinite pairwise non-homeomorphic arithmetic families with intersecting walls whose universal covers lie in C_ODH, without establishing finiteness of asymptotic Assouad–Nagata dimension. Third, for Abresch–Schroeder blow-ups in all dimensions n ≥ 4, we prove an N-fold CAT(0) tree-of-spaces reduction to closed convex chambers C, uncover an exponential indexed overlap trap c₁ exp(cR) for naive codimension-2 stratum neighborhoods in dimension 6 when a triple wall intersection occurs together with a hierarchical-threshold repair restoring uniform overlap multiplicity 1 per codimension (total ≤ 2, without claiming coverage of the bad set), and give an explicit concise ℍ³ convex-chamber counterexample showing that uniform boundary adherence fails to lock geodesics to a single supporting wall.
+
+## Contents
+
+- `paper/reduced_baum_connes_rank2_wall_5manifolds_v1.pdf`: the paper (v1, 30 pages).
+- `paper/reduced_baum_connes_rank2_wall_5manifolds_v1.tex`: its LaTeX source.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
