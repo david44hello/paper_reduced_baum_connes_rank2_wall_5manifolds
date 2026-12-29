@@ -1,0 +1,27 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "Rank2WallBC.H3.hypDist_self",
+    "Rank2WallBC.H3.hypDist_comm",
+    "Rank2WallBC.H3.hypDist_eq_zero",
+    "Rank2WallBC.H3.hypDist_triangle",
+    "Rank2WallBC.H3.semicircle_hz",
+    "Rank2WallBC.cat0_constant_dist_isometry",
+    "Rank2WallBC.prop_3_1_3_positivity",
+    "Rank2WallBC.r3_euclidean_packing_bound",
+    "Rank2WallBC.two_step_wall_compression",
+    "Rank2WallBC.norm_loss_absorption",
+    "Rank2WallBC.thm_1_2_arithmetic_family",
+    "Rank2WallBC.thm_1_4_a",
+    "Rank2WallBC.thm_1_4_b_naive_overlap_trap",
+    "Rank2WallBC.thm_1_4_c"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,0 +1,23 @@
+# Rank2WallBC Lean 4 library lakefile.
+# Copyright (C) Dave Goel 2026--now. See LICENSE.
+name = "Rank2WallBC"
+version = "0.1.0"
+defaultTargets = ["Rank2WallBC"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Rank2WallBC"
+
+[[lean_lib]]
+name = "RegistryChallenge"
+
+[[lean_lib]]
+name = "RegistrySolution"
